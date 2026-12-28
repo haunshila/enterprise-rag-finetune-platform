@@ -1,5 +1,7 @@
 # enterprise-rag-finetune-platform
 
+> **Live Sprint Board:** [AI Architect 3-Day Sprint](https://github.com/users/haunshila/projects/2)
+
 Enterprise RAG, RBAC security, policy gateway, telemetry, and reference architecture repository (Days 1 & 3).
 Companion model adaptation repository: `mlx-llm-finetune-lab` (Day 2).
 
