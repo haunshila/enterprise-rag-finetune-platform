@@ -39,3 +39,6 @@ testpaths = ["tests"]
 markers = [
     "hardware: tests requiring local Apple Silicon GPU or running Docker services",
 ]
+
+[tool.ruff.lint.isort]
+known-first-party = ["rag", "gateway", "eval", "ops"]

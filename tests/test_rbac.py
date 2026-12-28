@@ -6,6 +6,7 @@ from typing import Any
 import numpy as np
 import pytest
 from qdrant_client import models
+
 from rag.retriever import HybridRetriever, build_rbac_filter, normalize_roles
 
 
