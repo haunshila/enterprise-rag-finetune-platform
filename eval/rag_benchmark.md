@@ -8,9 +8,9 @@
 
 | Retrieval Mode | Hit@5 (%) | MRR@5 | RBAC Leaks | Abstention Acc (%) | P50 Latency (ms) | P95 Latency (ms) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `dense` | **97.5%** | `0.9437` | `0` | N/A (no reranker) | `10.0` | `12.8` |
-| `hybrid` | **97.5%** | `0.905` | `0` | N/A (no reranker) | `8.6` | `14.2` |
-| `hybrid_rerank` | **95.0%** | `0.9167` | `0` | 100.0% | `267.2` | `296.1` |
+| `dense` | **97.5%** | `0.9437` | `0` | N/A (no reranker) | `13.6` | `18.8` |
+| `hybrid` | **97.5%** | `0.905` | `0` | N/A (no reranker) | `12.8` | `20.8` |
+| `hybrid_rerank` | **95.0%** | `0.9167` | `0` | 100.0% | `403.1` | `522.4` |
 
 ## Key Architectural Observations
 - Compare `dense` vs. `hybrid` on exact identifier queries (`LLM01`–`LLM10`, `grad_checkpoint`, `mlx_lm.server`).
